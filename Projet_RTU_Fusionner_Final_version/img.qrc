@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/fallout">
+        <file>vault_boy.jpg</file>
+        <file>vault_boy_negative.jpg</file>
+        <file>manual.png</file>
+        <file>settings.png</file>
+        <file>erreur.jpg</file>
+        <file>init.jpg</file>
+        <file>test.jpg</file>
+        <file>vault_boy_negative(1).png</file>
+        <file>vault_boy_hacker.jpg</file>
+        <file>corne.jpg</file>
+        <file>cadenas-ferme.png</file>
+        <file>cadenas-ouvert.jpg</file>
+    </qresource>
+</RCC>
